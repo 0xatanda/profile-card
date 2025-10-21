@@ -1,77 +1,94 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Profile Card</title>
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profile Card</title>
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-    <main>
-        <article data-testid="test-profile-card" class="profile-card">
-            <figure class="avatar-container">
-                <img src="https://i.pravatar.cc/200" alt="User Avatar" class="avatar-image"
-                     data-testid="test-user-avatar"/>
-            </figure>
+  <main>
+    <article data-testid="test-profile-card" class="profile-card">
+      <figure class="avatar-container">
+        <img
+          src="https://i.pravatar.cc/200"
+          alt="User Avatar"
+          class="avatar-image"
+          data-testid="test-user-avatar"
+        />
+      </figure>
 
-           <section class="user-info">
-                <header>
-                    <h2 data-testid="test-user-name">Atanda Nafiu</h2>
-                </header>
+      <section class="user-info">
+        <header>
+          <h2 data-testid="test-user-name">Atanda Nafiu</h2>
+          <p data-testid="test-user-time" id="time"></p>
+        </header>
 
-                <p data-testid="test-user-bio">
-                    Passionate backend developer skilled in Go, Java, and DevOps practices,
-                    focused on building scalable fintech and community-driven applications.
-                </p>
+        <p data-testid="test-user-bio">
+          Passionate backend developer skilled in Go, Java, and DevOps practices,
+          focused on building scalable fintech and community-driven applications.
+        </p>
 
-                <nav data-testid="test-user-social-links" aria-label="Social">
-                    <ul>
-                        <li>
-                            <a
-                                href="https://twitter.com/atanda0x"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                data-testid="test-user-social-twitter"
-                            >Twitter</a>
-                        </li>
-                        <li>
-                            <a
-                                href="https://github.com/0xatanda"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                data-testid="test-user-social-github"
-                            >GitHub</a>
-                        </li>
-                        <li>
-                            <a
-                                href="https://linkedin.com/in/nafiu-atanda-7685681a7/"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                data-testid="test-user-social-linkedin"
-                            >LinkedIn</a>
-                        </li>
-                    </ul>
-                </nav>
-                <section data-testid="test-user-hobbies" aria-label="Hobbies">
-                    <h3>Hobbies</h3>
-                        <ul>
-                            <li>Coding open-source projects</li>
-                            <li>Community mapping</li>
-                            <li>Learning DevOps automation</li>
-                        </ul>
-                </section>
+        <nav data-testid="test-user-social-links" aria-label="Social Links">
+          <ul>
+            <li>
+              <a
+                href="https://twitter.com/atanda0x"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-testid="test-user-social-twitter"
+                >Twitter</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://github.com/0xatanda"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-testid="test-user-social-github"
+                >GitHub</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://linkedin.com/in/nafiu-atanda-7685681a7/"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-testid="test-user-social-linkedin"
+                >LinkedIn</a
+              >
+            </li>
+          </ul>
+        </nav>
 
-                <section data-testid="test-user-dislikes" aria-label="Dislikes">
-                    <h3>Dislikes</h3>
-                        <ul>
-                            <li>Poor documentation</li>
-                            <li>Unoptimized code</li>
-                            <li>Unreliable network</li>
-                        </ul>
-                </section>    
-           </section>
-        </article>
-    </main>
-    <script src="index.js"></script>
+        <section data-testid="test-user-hobbies" aria-label="Hobbies">
+          <h3>Hobbies</h3>
+          <ul>
+            <li>Coding open-source projects</li>
+            <li>Community mapping</li>
+            <li>Learning DevOps automation</li>
+          </ul>
+        </section>
+
+        <section data-testid="test-user-dislikes" aria-label="Dislikes">
+          <h3>Dislikes</h3>
+          <ul>
+            <li>Poor documentation</li>
+            <li>Unoptimized code</li>
+            <li>Unreliable network</li>
+          </ul>
+        </section>
+
+        <nav class="page-links">
+          <ul>
+            <li><a href="about.html">About Me</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </section>
+    </article>
+  </main>
+
+  <script src="index.js"></script>
 </body>
 </html>
