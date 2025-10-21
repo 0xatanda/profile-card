@@ -3,25 +3,31 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Profile Card</title>
-  <link rel="stylesheet" href="styles.css" />
+  <title>Atanda Nafiu | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <nav class="navbar" aria-label="Main navigation">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">Atanda Nafiu</a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
   <main>
     <article data-testid="test-profile-card" class="profile-card">
       <figure class="avatar-container">
-        <img
-          src="https://i.pravatar.cc/200"
-          alt="User Avatar"
-          class="avatar-image"
-          data-testid="test-user-avatar"
-        />
+        <img src="https://i.pravatar.cc/200" alt="User Avatar" class="avatar-image"
+             data-testid="test-user-avatar"/>
       </figure>
 
       <section class="user-info">
         <header>
           <h2 data-testid="test-user-name">Atanda Nafiu</h2>
-          <p data-testid="test-user-time" id="time"></p>
         </header>
 
         <p data-testid="test-user-bio">
@@ -29,35 +35,11 @@
           focused on building scalable fintech and community-driven applications.
         </p>
 
-        <nav data-testid="test-user-social-links" aria-label="Social Links">
+        <nav data-testid="test-user-social-links" aria-label="Social links">
           <ul>
-            <li>
-              <a
-                href="https://twitter.com/atanda0x"
-                target="_blank"
-                rel="noopener noreferrer"
-                data-testid="test-user-social-twitter"
-                >Twitter</a
-              >
-            </li>
-            <li>
-              <a
-                href="https://github.com/0xatanda"
-                target="_blank"
-                rel="noopener noreferrer"
-                data-testid="test-user-social-github"
-                >GitHub</a
-              >
-            </li>
-            <li>
-              <a
-                href="https://linkedin.com/in/nafiu-atanda-7685681a7/"
-                target="_blank"
-                rel="noopener noreferrer"
-                data-testid="test-user-social-linkedin"
-                >LinkedIn</a
-              >
-            </li>
+            <li><a href="https://twitter.com/atanda0x" target="_blank" data-testid="test-user-social-twitter">Twitter</a></li>
+            <li><a href="https://github.com/0xatanda" target="_blank" data-testid="test-user-social-github">GitHub</a></li>
+            <li><a href="https://linkedin.com/in/nafiu-atanda-7685681a7/" target="_blank" data-testid="test-user-social-linkedin">LinkedIn</a></li>
           </ul>
         </nav>
 
@@ -78,13 +60,6 @@
             <li>Unreliable network</li>
           </ul>
         </section>
-
-        <nav class="page-links">
-          <ul>
-            <li><a href="about.html">About Me</a></li>
-            <li><a href="contact.html">Contact</a></li>
-          </ul>
-        </nav>
       </section>
     </article>
   </main>
